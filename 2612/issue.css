@@ -1,0 +1,33 @@
+html { scroll-behavior:smooth }
+.article-image img { display:block; height:auto; max-width:100%; margin:auto }
+.article-image figcaption { color:#525252; font-size:.85rem; text-align:center; margin-top:.6rem }
+.issue-notes { border-top:1px solid #e2e2e2; margin-top:2rem }
+.issue-notes p { font-size:.9rem; overflow-wrap:anywhere }
+.issue-article-nav { display:flex; justify-content:space-between; gap:1rem; margin:2rem 1.5rem 0; font-size:.9rem }
+.issue-footer { padding:2rem 1.5rem; text-align:center }
+.issue-footer .publication-links { margin:1rem auto }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
+
+.contents :is(h3,h4).article-subheading { margin:2rem 1.5rem 0; padding:0; font-size:1.25rem; font-weight:750; line-height:1.5; letter-spacing:-.03rem; text-indent:0; text-align:start; word-break:keep-all }
+.contents h4.article-subheading { font-size:1.1rem }
+.issue-article-nav a, .issue-footer > a { text-decoration:underline; text-underline-offset:.2em }
+
+#cover.issue-cover { display:grid; grid-template-rows:auto 1fr; height:auto; min-height:clamp(35rem,100svh,56rem); overflow:hidden; background:#2d3394; color:#fff; padding-top:4.25rem; }
+#cover.issue-cover::after { content:none; }
+#cover.issue-cover .publication-home { color:#fff; border-color:currentColor; }
+#cover.issue-cover .cover-inner { position:relative; inset:auto; padding:0 1rem; transform:none; }
+#cover.issue-cover .cover-title { margin:0; }
+#cover.issue-cover .cover-title span { font-size:clamp(2.1rem,8vw,3.25rem); line-height:1.12; word-break:keep-all; }
+
+#cover.issue-cover .cover-title span { font-size:clamp(1.65rem,8vw,3rem); line-height:1.22; }
+#cover.issue-cover .cover-image { position:relative; height:clamp(16rem,56svh,33rem); margin:1rem auto; align-self:center; }
+#cover.issue-cover .cover-image figure { position:static; width:100%; height:100%; transform:none; margin:0; }
+#cover.issue-cover .cover-image img { display:block; width:100%; height:100%; object-fit:contain; }
+.subtitle { margin:0 1.5rem 1.5rem; text-align:center; font-size:1.12rem; line-height:1.5; word-break:keep-all; }
+.contents p.editor { font-size:.94rem; color:#494949; overflow-wrap:anywhere; }
+.contents sup a { color:#2d3394; text-decoration:underline; }
+.article-image img { cursor:zoom-in; }
+.section-bottom-writer { align-items:center; }
+.section-bottom-writer figure { max-width:7rem; }
+.section-bottom-writer img { width:100%; height:auto; }
+.section-writer { line-height:1.8; }

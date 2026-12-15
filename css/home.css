@@ -109,3 +109,11 @@ h1 { margin:0; font-size:clamp(42px,5.8vw,74px); line-height:1.13; letter-spacin
  .poster-november .poster-title { font-size:clamp(26px,7vw,34px); }
  .poster-november img { bottom:-20%; }
 }
+
+.poster-december { background:#2d3394; color:#fff; container-type:inline-size; }
+.poster-december .poster-title { font-size:10.2cqw; line-height:1.22; margin-top:8cqw; }
+.poster-december img { width:86%; height:60%; left:7%; bottom:3%; }
+@media(max-width:650px) {
+ .poster-december .poster-title { font-size:9cqw; margin-top:4cqw; }
+ .poster-december img { height:57%; left:10%; }
+}
